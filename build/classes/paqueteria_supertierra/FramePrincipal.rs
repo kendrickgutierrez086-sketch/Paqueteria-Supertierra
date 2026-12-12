@@ -1,0 +1,8 @@
+Paqueteria_Supertierra.FramePrincipal$1
+Paqueteria_Supertierra.FramePrincipal
+Paqueteria_Supertierra.FramePrincipal$2
+Paqueteria_Supertierra.FramePrincipal$3
+Paqueteria_Supertierra.FramePrincipal$4
+Paqueteria_Supertierra.FramePrincipal$5
+Paqueteria_Supertierra.FramePrincipal$6
+Paqueteria_Supertierra.FramePrincipal$7
